@@ -1,6 +1,6 @@
 header: Age/Application.h
 
-Application base class. Although can be executed on its own, it's recommended to expand it and use a child class. (See also [EntryPoint](wiki/Important-Headers##EntryPoint.h)) 
+Application base class. Although can be executed on its own, it's recommended to expand it and use a child class. (See also [EntryPoint](wiki/Important-Headers#entrypointh)) 
 
 ## Public methods:
 
