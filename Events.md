@@ -7,10 +7,12 @@ Event abstract class.
 ``` c++
 virtual EventType GetEventType() const
 ```
+Returns Event's type.
 
 ``` c++
 virtual const char* Name() const
 ```
+Return Event's name.
 
 ``` c++
 virtual int CategoryFlags() const
