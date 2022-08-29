@@ -20,3 +20,10 @@ void OnWindowClose(WindowCloseEvent& e)
 ```
 Handles [WindowCloseEvent](wiki/window_close_event_class)
 
+## Related
+
+``` c++
+Application* CreateApplication()
+```
+A function also declared in the "Application.h". Must be implemented on the client side and return a pointer to the (extended) Application class instance
+
