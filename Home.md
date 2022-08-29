@@ -1,5 +1,5 @@
 Welcome to the AGE wiki!
 
 ## Basic components:
-* [Application](wiki/application)
-* [Important headers](wiki/important_headers)
+* [Application](wiki/Application-(Class))
+* [Important headers](wiki/Important-Headers)
