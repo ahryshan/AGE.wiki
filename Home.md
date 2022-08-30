@@ -1,3 +1,6 @@
 Welcome to the AGE wiki!
 
-## Basic components:
+## Core:
+### Classes:
+* [Application](https://github.com/nightingazer/AGE/wiki/Application)
+### Headers:
