@@ -136,8 +136,15 @@ Base class for mouse button events.
 | protected | MouseButtonEvent(MouseCode mouseButtonCode) |             |
 
 ### Methods
-|  | Name                    | Description             |
-|--|-------------------------|-------------------------|
+
+|  | Name                    | Description              |
+|--|-------------------------|--------------------------|
+|  | MouseCode MouseButton() | mouseButtonCode_ getter. |
+
+### Variables
+|           | Name                 | Description |
+|-----------|----------------------|-------------|
+| protected | MouseCode mouseCode_ |             |
 |  | MouseCode MouseButton() | mouseButtonCode_ getter |
 
 ## AGE::MouseButtonPressedEvent (class)
@@ -146,6 +153,8 @@ header: "Age/Events/MouseEvent.h"
 parent: [MouseButtonEvent][]
 
 Event informing that mouse button was pressed.
+
+
 
 ## AGE::MouseButtonReleasedEvent (class)
 header: "Age/Events/MouseEvent.h"
@@ -166,6 +175,72 @@ Event informing that mouse was moved to {x, y} position.
 |  | Name                              | Description |
 |--|-----------------------------------|-------------|
 |  | MouseMovedEvent(float x, float y) |             |
+
+### Methods
+
+|  | Name      | Description|
+|--|-----------|------------|
+|  | float X() | x_ getter. |
+|  | float Y() | y_ getter. |
+
+### Variables
+
+|         | Name     | Description |
+|---------|----------|-------------|
+| private | float x_ |             |
+| private | float y_ |             |
+
+## AGE::MouseScrolledEvent (class)
+header: "Age/Events/MouseEvent.h"
+
+parent: [Event][]
+
+### Constructors
+
+|  | Name                                                         | Description |
+|--|--------------------------------------------------------------|-------------|
+|  | MouseScrolledEvent(const float xOffset, const float yOffset) |             |
+
+### Methods
+
+|  | Name            | Description      |
+|--|-----------------|------------------|
+|  | float xOffset() | xOffset_ getter. |
+|  | float yOffset() | yOffset_ getter. |
+
+### Variables
+
+|   | Name           | Description |
+|---|----------------|-------------|
+|   | float xOffset_ |             |
+|   | float yOffset_ |             |
+
+## AGE::WindowCloseEvent (class)
+header: "Age/Events/WindowEvent.h"
+
+parent: [Event][]
+
+Event informing that window should be closed.
+
+## AGE::WindowResizeEvent (class)
+header: "Age/Events/WindowEvent.h"
+
+parent: [Event][]
+
+Event informing that window was resized.
+
+### Constructors
+
+|   | Name                                                       | Description |
+|---|------------------------------------------------------------|-------------|
+|   | WindowResizeEvent(unsigned int width, unsigned int height) |             |
+
+### Variables
+
+|   | Name          | Description |
+|---|---------------|-------------|
+|   | float width_  |             |
+|   | float height_ |             |
 
 ## Macros
 
