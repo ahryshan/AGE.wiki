@@ -3,6 +3,7 @@ Welcome to the AGE wiki!
 ## Core
 ### Components
 * [Application](https://github.com/nightingazer/AGE/wiki/Application)
+* [Events](https://github.com/nightingazer/AGE/wiki/Events)
 * [Logging](https://github.com/nightingazer/AGE/wiki/Logging)
 * [Window](https://github.com/nightingazer/AGE/wiki/Window)
 ### Headers
