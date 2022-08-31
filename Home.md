@@ -4,6 +4,7 @@ Welcome to the AGE wiki!
 ### Components:
 * [Application](https://github.com/nightingazer/AGE/wiki/Application)
 * [Logging](https://github.com/nightingazer/AGE/wiki/Logging)
+* [Window](https://github.com/nightingazer/AGE/wiki/Window)
 ### Headers:
 * [Age.h](https://github.com/nightingazer/AGE/wiki/Age.h)
 * [Assert.h](https://github.com/nightingazer/AGE/wiki/Assert.h)
