@@ -1,5 +1,8 @@
 Welcome to the AGE wiki!
 
+## General
+* [Naming conventions](https://github.com/nightingazer/AGE/wiki/Naming-Conventions)
+
 ## Core
 ### Components
 * [Application](https://github.com/nightingazer/AGE/wiki/Application)
