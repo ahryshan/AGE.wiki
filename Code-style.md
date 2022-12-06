@@ -55,7 +55,8 @@ private:
 ```
 
 ## Functions 
-Functions outside the classes should be named according to C conventions with snake_case (e.g. make_padded_hex())
+Utility functions that are outside of a class should be named according to C conventions with snake_case (e.g. make_padded_hex()), especially if that function does not show up in a header file. 
+And it is hard to explain, but sometimes we does not obey this rule. For example CreateApplication(). It feels wrong to name it in snake_case, and I can't necessarily explain why, it's just there is some resistance of my soul when I look on the create_application(). I'll pay $5 anyone, who will come up with a sound description and reasoning why make_padded_hex(), but CreateApplication().
 
 ## Global Variables
 Global variables must be named with g_<PascalCase>.
